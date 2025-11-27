@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMoney</title>
+    <link rel="stylesheet" href="MyMoney(Main Page).css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/86c69c1c6c.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+    <div class="page">
+        <div class="navbar">
+            <i class="ri-menu-line menubar"></i>
+            <h1 class="websiteName">My Money</h1>
+        </div>
+        <div class="bottom">
+            <div class="sidebar">
+                <button class="leaveoption"><i class="ri-close-large-line leaveicon"></i></button>
+                <div class="Records">
+                    <i class="ri-file-list-line recordsPage"></i>
+                    <p class="RecordsName">Records</p>
+                </div>
+                <div class="Analysis">
+                    <i class="ri-pie-chart-2-line analysisPage"></i>
+                    <p class="AnalysisName">Analysis</p>
+                </div>
+                <div class="Budgets">
+                    <i class="ri-wallet-line budgetsPage"></i>
+                    <p class="BudgetsName">MoneyBOT</p>
+                </div>
+                <!-- <div class="Savings">
+                    <i class="ri-currency-line savingsPage"></i>
+                    <p class="SavingsName">Savings</p>
+                </div> -->
+                <!-- <div class="FAQ">
+                    <i class="ri-question-line FAQPage"></i>
+                    <p class="FAQName">FAQ</p>
+                </div> -->
+                <!-- <div class="Settings">
+                    <i class="ri-settings-3-line settingsPage"></i>
+                    <p class="SettingsName">Settings</p>
+                </div> -->
+                <!-- <i class="ri-corner-down-right-line logoutPage"></i> -->
+            </div>
+            <div class="mainpage">
+                <div class="data">
+                    <div class="income">
+                        <div class="incomedata">
+                            <h1 class="incomeName">Income</h1>
+                            <i class="ri-arrow-up-line incomeLogo"></i>
+                        </div>
+                        <p class="incomeAmount">Rs. 0</p>
+                    </div>
+                    <div class="expenses">
+                        <div class="expensesdata">
+                            <h1 class="expensesName">Expenses</h1>
+                            <i class="ri-arrow-down-line expensesLogo"></i>
+                        </div>
+                        <p class="expensesAmount">Rs. 0</p>
+                    </div>
+                    <div class="balance">
+                        <div class="balancedata">
+                            <h1 class="balanceName">Balance</h1>
+                            <i class="ri-wallet-3-line balanceLogo"></i>
+                        </div>
+                        <p class="balanceAmount">Rs. 0</p>
+                    </div>
+                    <div class="date">
+                        <p class="year">2025</p>
+                        <p class="month">November</p>
+                    </div>
+                </div>
+                <div class="moneyRecords">
+                    <i class="ri-file-paper-2-line norecordsicon"></i>
+                    <p class="norecords">No Records yet</p>
+                </div>
+                <div class="add">
+                    <i class="ri-add-large-line addicon"></i>
+                </div>
+                <div class="addmainpage">
+                    <h1 class="addtext">Add</h1>
+                    <div class="addtypes">
+                        <p class="incomeadd">Income</p>
+                        <p class="expenseadd">Expense</p>
+                    </div>
+                    <div class="incomepage">
+                        <div class="incomethings">
+                            <form action="" class="incomeform">
+                                <div class="incomeCategories">
+                                    <div class="salary">
+                                        <input type="radio" id="1" class="salaryInput" name="radio">
+                                        <div class="salaryData">
+                                            <i class="ri-briefcase-line salaryicon"></i>
+                                            <label for="1" class="salaryName">Salary</label>
+                                        </div>
+                                    </div>
+                                    <div class="investments">
+                                        <input type="radio" id="2" class="investmentsInput" name="radio">
+                                        <div class="investmentsData">
+                                            <i class="ri-line-chart-line investmentsicon"></i>
+                                            <label for="2" class="investmentsName">Investments</label>
+                                        </div>
+                                    </div>
+                                    <div class="partTime">
+                                        <input type="radio" id="3" class="partTimeInput" name="radio">
+                                        <div class="partTimeData">
+                                            <i class="ri-file-history-line partTimeicon"></i>
+                                            <label for="3" class="partTimeName">Part-Time</label>
+                                        </div>
+                                    </div>
+                                    <div class="rental">
+                                        <input type="radio" id="4" class="rentalInput" name="radio">
+                                        <div class="rentalData">
+                                            <i class="ri-home-5-line rentalicon"></i>
+                                            <label for="4" class="rentalName">Rental</label>
+                                        </div>
+                                    </div>
+                                    <div class="bonus">
+                                        <input type="radio" id="5" class="bonusInput" name="radio">
+                                        <div class="bonusData">
+                                            <i class="ri-gift-line bonusicon"></i>
+                                            <label for="5" class="bonusName">Bonus</label>
+                                        </div>
+                                    </div>
+                                    <div class="others">
+                                        <input type="radio" id="6" class="othersInput" name="radio">
+                                        <div class="othersData">
+                                            <i class="ri-hand-coin-line othersicon"></i>
+                                            <label for="6" class="othersName">Others</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="noteinput-group">
+                                        <input type="text" name="text" autocomplete="off" class="noteinput" required>
+                                        <!-- <textarea name="" id="" rows="3" cols="10"></textarea> -->
+                                        <label class="user-label">Enter a note:</label>
+                                    </div>
+                                    <div class="incomeothersData">
+                                        <input type="date" class="dateinput" required>
+                                        <div class="amountinput-group">
+                                            <input type="text" name="text" autocomplete="off" class="amountinput"
+                                                placeholder="Enter the amount:" required>
+                                            <!-- <label class="user-label1">Enter the amount:</label> -->
+                                        </div>
+                                    </div>
+
+                                    <button class="enterbtn">Enter</button>
+                            </form>
+                        </div>
+                        <button class="cancelbtn">Cancel</button>
+                    </div>
+                </div>
+                <div class="expensepage">
+                    <div class="expensethings">
+                        <form action="" class="incomeform">
+                            <div class="expenseCategories">
+                                <div class="shopping">
+                                    <input type="radio" id="a1" class="shoppingInput" name="radio1">
+                                    <div class="shoppingData">
+                                        <i class="ri-shopping-cart-2-line shoppingicon"></i>
+                                        <label for="a1" class="shoppingName">Shopping</label>
+                                    </div>
+                                </div>
+                                <div class="food">
+                                    <input type="radio" id="a2" class="foodInput" name="radio1">
+                                    <div class="shoppingData">
+                                        <i class="ri-restaurant-line foodicon"></i>
+                                        <label for="a2" class="foodName">Food</label>
+                                    </div>
+                                </div>
+                                <div class="entertainment">
+                                    <input type="radio" id="a3" class="entertainmentInput" name="radio1">
+                                    <div class="entertainmentData">
+                                        <i class="ri-gamepad-line entertainmenticon"></i>
+                                        <label for="a3" class="entertainmentName">Entertainment</label>
+                                    </div>
+                                </div>
+                                <div class="home">
+                                    <input type="radio" id="a4" class="homeInput" name="radio1">
+                                    <div class="homeData">
+                                        <i class="ri-home-line homeicon"></i>
+                                        <label for="a4" class="homeName">Home</label>
+                                    </div>
+                                </div>
+                                <div class="education">
+                                    <input type="radio" id="a5" class="educationInput" name="radio1">
+                                    <div class="educationData">
+                                        <i class="ri-git-repository-line educationicon"></i>
+                                        <label for="a5" class="educationName">Education</label>
+                                    </div>
+                                </div>
+                                <div class="sports">
+                                    <input type="radio" id="a6" class="sportsInput" name="radio1">
+                                    <div class="sportsData">
+                                        <i class="ri-basketball-line sportsicon"></i>
+                                        <label for="a6" class="sportsName">Sports</label>
+                                    </div>
+                                </div>
+                                <div class="transportation">
+                                    <input type="radio" id="a7" class="transportationInput" name="radio1">
+                                    <div class="transportationData">
+                                        <i class="ri-bus-fill transportationicon"></i>
+                                        <label for="a7" class="transportationName">Transportation</label>
+                                    </div>
+                                </div>
+                                <div class="health">
+                                    <input type="radio" id="a8" class="healthInput" name="radio1">
+                                    <div class="healthData">
+                                        <i class="ri-first-aid-kit-line healthicon"></i>
+                                        <label for="a8" class="healthName">Health</label>
+                                    </div>
+                                </div>
+                                <div class="phone">
+                                    <input type="radio" id="a9" class="phoneInput" name="radio1">
+                                    <div class="phoneData">
+                                        <i class="ri-smartphone-line phoneicon"></i>
+                                        <label for="a9" class="phoneName">Phone</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="noteinput-group1">
+                                    <input type="text" name="text" autocomplete="off" class="noteinput1" required>
+                                    <!-- <textarea name="" id="" rows="3" cols="10"></textarea> -->
+                                    <label class="user-label1">Enter a note:</label>
+                                </div>
+                                <div class="incomeothersData1">
+                                    <input type="date" class="dateinput1" required>
+                                    <div class="amountinput-group1">
+                                        <input type="text" name="text" autocomplete="off" class="amountinput1"
+                                            placeholder="Enter the amount:" required>
+                                        <!-- <label class="user-label1">Enter the amount:</label> -->
+                                    </div>
+                                </div>
+                                <button class="cancelbtn1">Cancel</button>
+                                <button class="enterbtn1">Enter</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="moneyrecordsData1">
+            <div class="incomerecords">
+                <p class="incomerecordsName">Income Records</p>
+            </div>
+            <div class="expenserecords">
+                <p class="expenserecordsName">Expense Records</p>
+            </div>
+        </div>
+        <div class="analysisPage2">
+            <i class="ri-file-paper-2-line norecordsicon"></i>
+            <p class="norecords">No Records yet</p>
+        </div>
+        <div class="analysisPage1">
+            <!-- <p>hello</p> -->
+            <canvas id="expenseChart"></canvas>
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+            <div class="analysisbars">
+                <div class="shoppingbar">
+                    <i class="ri-shopping-cart-2-line shoppingbaricon"></i>
+                    <p class="shoppingbarname">Shopping</p>
+                    <p class="shoppingbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-restaurant-line foodbaricon"></i>
+                    <p class="shoppingbarname foodbarname">Food</p>
+                    <p class="foodbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-gamepad-line entertainmentbaricon"></i>
+                    <p class="shoppingbarname entertainmentbarname">Entertainment</p>
+                    <p class="entertainmentbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-home-line homebaricon"></i>
+                    <p class="shoppingbarname homebarname">Home</p>
+                    <p class="homebaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-git-repository-line educationbaricon"></i>
+                    <p class="shoppingbarname educationbarname">Education</p>
+                    <p class="educationbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-basketball-line sportsbaricon"></i>
+                    <p class="shoppingbarname sportsbarname">Sports</p>
+                    <p class="sportsbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-bus-fill transportationbaricon"></i>
+                    <p class="shoppingbarname transportationbarname">Transportation</p>
+                    <p class="transportationbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-first-aid-kit-line healthbaricon"></i>
+                    <p class="shoppingbarname healthbarname">Health</p>
+                    <p class="healthbaramount">Rs. 0</p>
+                </div> 
+                <div class="shoppingbar">
+                    <i class="ri-smartphone-line phonebaricon"></i>
+                    <p class="shoppingbarname phonebarname">Phone</p>
+                    <p class="phonebaramount">Rs. 0</p>
+                </div> 
+            </div>
+
+        </div>
+        <div class="chatpage">
+            <h1 class="chatName">MoneyBOT</h1>
+            <div class="chat-container">
+                <div class="chat-box">
+                    <!-- <div class="message user-message">Hello</div> -->
+                    <!-- <div class="message bot-message">Hi</div> -->
+                </div>
+                <div class="input-area">
+                    <input type="text" class="user-input" placeholder="Type your message" autocomplete="off">
+                    <button class="send-btn">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    <script src="MyMoney(Main Page).js"></script>
+</body>
+
+</html>

@@ -1,0 +1,881 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: #90e0ef;
+  height: 65px;
+  padding-top: 1vh;
+  display: flex;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  position: relative;
+  /* padding: 2vw 0.5vh 2vw 0.5vh; */
+}
+.websiteName {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 1vw;
+  /* margin-bottom: 0.5vh; */
+  /* border: 1px solid black; */
+  width: 12vw;
+  color: black;
+  margin-top: 0.5vh;
+}
+
+.menubar {
+  margin-left: 1vw;
+  /* margin-top: 0.5vh; */
+  font-size: 35px;
+  padding: 0.5vw;
+  border: 1px solid #8FDEED;
+  border-radius: 50%;
+  height: 4vh;
+  cursor: pointer;
+  /* margin-bottom: 0.5vh; */
+  /* overflow: hidden; */
+}
+.menubar:hover {
+  background-color: rgb(176, 215, 240);
+  border: 1px solid skyblue;
+}
+.sidebar {
+  background-color: #b2e0ec;
+  /* border: 1px solid black; */
+  display: flex;
+  flex-direction: column;
+  width: 16vw;
+  /* overflow: hidden; */
+  padding: 0.5rem;
+  height: 91.5vh;
+  transition: all 0.5s ease-in-out;
+  display: none;
+  z-index: 10;
+  /* position: sticky; */
+}
+.leaveoption{
+  position: absolute;
+  padding: 0.7rem;
+  z-index: 11;
+  cursor: pointer;
+  position: fixed;
+  background-color: #2E2E2E;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 black, -2px 2px 0 black, 2px -2px 0 black, -2px -2px 0 black;
+  border: 3px solid white;
+  left: 17.6vw;
+  top: 10vh;
+}
+.leaveicon{
+  font-size: 30px;
+}
+/* .budgetsPage{
+  border: 1px solid black;
+  z-index: 15;
+} */
+
+.recordsPage,
+.analysisPage,
+.budgetsPage,
+.savingsPage,
+.settingsPage,
+.FAQPage {
+  cursor: pointer;
+  font-size: 40px;
+  margin-left: 1vw;
+  /* margin-top: 3vh; */
+  /* transition: all 0.5s ease-in-out; */
+}
+.logoutPage {
+  cursor: pointer;
+  font-size: 40px;
+  margin-left: 1.25vw;
+  margin-top: 28vh;
+  /* transition: all 0.5s ease-in-out; */
+}
+.Records {
+  display: flex;
+  /* border: 1px solid black; */
+  margin-top: 3vh;
+  margin-left: 0.25vw;
+  /* width: 15vw; */
+  border-radius: 10px;
+  padding: 0.5vh;
+  cursor: pointer;
+  position: relative;
+  width: 14.5vw;
+  height: 6vh;
+  /* overflow: hidden; */
+  transition: all 0.5s ease-in-out;
+}
+.Analysis,
+.Budgets,
+.FAQ,
+.Savings,
+.Settings {
+  display: flex;
+  /* border: 1px solid black; */
+  margin-top: 1.5vh;
+  margin-left: 0.25vw;
+  /* width: 15vw; */
+  border-radius: 10px;
+  padding: 0.5vh;
+  cursor: pointer;
+  width: 14.5vw;
+  height: 6vh;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+.Records:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.Analysis:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.Budgets:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.FAQ:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.Savings:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.Settings:hover {
+  background-color: #7ca6b8;
+  /* width: 15vw; */
+}
+.RecordsName,
+.AnalysisName,
+.BudgetsName,
+.FAQName,
+.SavingsName,
+.SettingsName {
+  margin-top: 0.25vh;
+  font-size: 30px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-left: 2vw;
+}
+.bottom {
+  display: flex;
+  /* background-color: #EBE9EA; */
+}
+.mainpage {
+  background-color: #ebe9ea;
+  min-height: 87vh;
+  width: 99vw;
+  padding: 1vw;
+}
+.addmainpage{
+  display: none;
+}
+.income {
+  /* border: 1px solid black; */
+  padding: 1vh;
+  border-radius: 10px;
+  background-color: #cfffcf;
+  height: 12vh;
+  /* width: 20vw; */
+}
+.data {
+  display: flex;
+  /* border: 1px solid black; */
+  padding: 1vw;
+  border-radius: 10px;
+  background-color: white;
+  justify-content: space-evenly;
+  /* display: none; */
+}
+.incomedata,
+.expensesdata,
+.balancedata {
+  display: flex;
+}
+.incomeName,
+.expensesName,
+.balanceName {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-left: 1vw;
+}
+.incomeLogo {
+  font-size: 30px;
+  padding: 0.5vh;
+  border: 1px solid #1c7c00;
+  border-radius: 50%;
+  margin-left: 3vw;
+  color: white;
+  background-color: #1c7c00;
+  margin-right: 1vw;
+}
+.incomeAmount,
+.expensesAmount,
+.balanceAmount {
+  font-size: 40px;
+  margin-left: 1vw;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.expenses {
+  padding: 1vh;
+  border-radius: 10px;
+  background-color: #ffd1d7;
+  height: 12vh;
+}
+.expensesLogo {
+  font-size: 30px;
+  font-size: 30px;
+  padding: 0.5vh;
+  border: 1px solid red;
+  border-radius: 50%;
+  margin-left: 3vw;
+  color: white;
+  background-color: red;
+  margin-right: 1vw;
+}
+.balance {
+  padding: 1vh;
+  border-radius: 10px;
+  background-color: #ecebfd;
+  height: 12vh;
+}
+.balanceLogo {
+  font-size: 30px;
+  padding: 0.75vh;
+  border: 1px solid #1a23ff;
+  border-radius: 50%;
+  margin-left: 3vw;
+  color: white;
+  background-color: #1a23ff;
+  margin-right: 1vw;
+}
+.date {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 1vw;
+}
+.year {
+  font-size: 30px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-left: 1.35vw;
+}
+.month {
+  font-size: 25px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.moneyRecords {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1vw;
+  margin-top: 3vh;
+  margin-top: 3vh;
+  display: flex;
+  flex-direction: column;
+  height: 59vh;
+  justify-content: center;
+  align-items: center;
+  /* display: none; */
+  /* padding-top: 10vh; */
+}
+.norecordsicon {
+  font-size: 30vh;
+}
+.norecords {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  /* margin-left: 39vw; */
+}
+.add {
+  border: 1px solid #90e0ef;
+  position: absolute;
+  /* width: 4vw; */
+  bottom: 2vh;
+  left: 94vw;
+  padding: 1vw;
+  border-radius: 50%;
+  background-color: #90e0ef;
+  cursor: pointer;
+  z-index: 10;
+  position: fixed;
+  /* display: none; */
+}
+.addicon {
+  font-size: 40px;
+  font-weight: bolder;
+  color: black;
+}
+.addmainpage {
+  background-color: white;
+  border-radius: 10px;
+  padding: 2vw;
+  height: 76vh;
+}
+.addtext {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  margin-left: 40vw;
+}
+.addtypes {
+  display: flex;
+  /* justify-content: center; */
+  /* border: 1px solid black; */
+}
+.incomeadd {
+  padding: 2vh 3vw;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 3px solid #ADCED3;
+  border-radius: 5px;
+  font-size: 25px;
+  margin-right: 10vw;
+  margin-left: 26.5vw;
+  cursor: pointer;
+  background-color: #90e0ef;
+  /* font-weight: bold; */
+  /* width: 10vw; */
+  /* justify-content: center; */
+}
+.expenseadd {
+    padding: 2vh 3vw;
+    cursor: pointer;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 3px solid black;
+  border-radius: 5px;
+  font-size: 25px;
+  /* margin-left: 5vw; */
+}
+.salary{
+  border: 3px solid black;
+  width: 8vw;
+  height: 8vw;
+  margin-top: 4vh;
+  margin-left: 5vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.salaryInput, .investmentsInput, .partTimeInput, .rentalInput, .bonusInput, .othersInput{
+  position: absolute;
+  height: 15%;
+  width: 15%;
+  margin: 0;
+  cursor: pointer;
+  z-index: 2;
+  opacity: 0;
+}
+.salaryData, .investmentsData, .partTimeData, .rentalData, .bonusData, .othersData{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.salaryicon, .investmentsicon, .partTimeicon, .rentalicon, .bonusicon, .othersicon{
+  font-size: 50px;
+  margin-top: 3vh;
+}
+.salaryName, .investmentsName, .partTimeName, .rentalName, .bonusName, .othersName{
+  /* font-size: 27px; */
+  font-size: 27px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.incomeCategories{
+  display: flex;
+  /* border: 1px solid black; */
+  width: 27vw;
+  flex-wrap: wrap;
+}
+.investments{
+  border: 3px solid black;
+  width: 8vw;
+  height: 8vw;
+  margin-top: 4vh;
+  margin-left: 2vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.partTime, .bonus{
+  border: 3px solid black;
+  width: 8vw;
+  height: 8vw;
+  margin-top: 2vh;
+  margin-left: 5vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.incomeform{
+  display: flex;
+}
+.rental, .others{
+  border: 3px solid black;
+  width: 8vw;
+  height: 8vw;
+  margin-top: 2vh;
+  margin-left: 2vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.noteinput-group, .noteinput-group1 {
+ position: relative;
+ margin-top: 6vh;
+ margin-left: 5vw;
+}
+
+.noteinput, .noteinput1 {
+ border: solid 1.5px black;
+ border-radius: 1rem;
+ background: none;
+ padding: 1rem;
+ font-size: 25px;
+ /* color: #f5f5f5; */
+ transition: border 150ms cubic-bezier(0.4,0,0.2,1);
+ width: 40vw;
+ height: 14vh;
+ cursor: pointer;
+}
+
+.user-label, .user-label1 {
+ position: absolute;
+ left: 15px;
+ /* color: #e8e8e8; */
+ pointer-events: none;
+ transform: translateY(1rem);
+ transition: 150ms cubic-bezier(0.4,0,0.2,1);
+ font-size: 28px;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.noteinput:focus, .input:valid {
+ outline: none;
+ border: 1.5px solid #1a73e8;
+}
+.noteinput1:focus, .input:valid {
+ outline: none;
+ border: 1.5px solid #1a73e8;
+}
+
+.noteinput:focus ~ label, .input:valid ~ label {
+ transform: translateY(-50%) scale(0.8);
+ background-color: white;
+ padding: 0 .2em;
+ color: #2196f3;
+}
+.note1input:focus ~ label, .input:valid ~ label {
+ transform: translateY(-50%) scale(0.8);
+ background-color: white;
+ padding: 0 .2em;
+ color: #2196f3;
+}
+.dateinput, .dateinput1{
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1.5px solid black;
+  /* position: relative; */
+  cursor: pointer;
+  margin-left: 5vw;
+  margin-top: 2vh;
+  width: 17vw;
+  font-size: 25px;
+}
+.incomethings{
+  display: flex;
+  /* border: 1px solid black; */
+}
+.amountinput-group, .amountinput-group1 {
+ position: relative;
+ /* margin-top: 6vh; */
+ /* margin-left: 5vw; */
+}
+.amountinput, .amountinput1{
+  border: solid 1.5px black;
+ border-radius: 10px;
+ background: none;
+ padding: 1rem;
+ font-size: 25px;
+ /* color: #f5f5f5; */
+ transition: border 150ms cubic-bezier(0.4,0,0.2,1);
+ width: 17vw;
+ /* height: 8vh; */
+ cursor: pointer;
+ margin-top: 2vh;
+ margin-left: 4vw;
+}
+.incomeothersData, .incomeothersData1{
+  display: flex;
+}
+.amountinput::placeholder{
+  color: black;
+}
+.amountinput1::placeholder{
+  color: black;
+}
+.enterbtn, .enterbtn1{
+  position: absolute;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 10vw;
+  font-size: 23px;
+  cursor: pointer;
+  top: 68vh;
+  left: 56vw;
+  font-weight: bold;
+  color: white;
+  background-color: #3fae1dc1;
+  border: 3px solid #3fae1dc1;
+}
+.enterbtn1{
+  left: 60vw;
+}
+.enterbtn:hover{
+  border: 3px solid darkgreen;
+  /* margin-bottom: 100px; */
+}
+.enterbtn1:hover{
+  border: 3px solid darkgreen;
+  /* margin-bottom: 100px; */
+}
+.cancelbtn, .cancelbtn1{
+  position: absolute;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 10vw;
+  font-size: 23px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  background-color: #1A73E8;
+  border: 3px solid #1A73E8;
+  left: 87vw;
+  top: 85vh;
+}
+.cancelbtn:hover{
+  border: 3px solid darkblue;
+}
+.cancelbtn1:hover{
+  border: 3px solid darkblue;
+}
+.expensethings{
+  display: flex;
+}
+.expenseCategories{
+  display: flex;
+  /* border: 1px solid black; */
+  width: 31vw;
+  flex-wrap: wrap;
+}
+.shopping, .food, .entertainment, .home, .education, .sports, .transportation, .health, .phone{
+  border: 3px solid black;
+  width: 8vw;
+  height: 8vw;
+  margin-top: 3vh;
+  margin-left: 2vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.shoppingInput, .foodInput, .entertainmentInput, .homeInput, .educationInput, .sportsInput, .transportationInput, .healthInput, .phoneInput{
+  position: absolute;
+  height: 15%;
+  width: 15%;
+  margin: 0;
+  cursor: pointer;
+  z-index: 2;
+  opacity: 0;
+}
+.shoppingicon, .foodicon, .entertainmenticon, .homeicon, .educationicon, .sportsicon, .transportationicon, .healthicon, .phoneicon{
+  font-size: 50px;
+  margin-top: 3vh;
+}
+.shoppingData, .foodData, .entertainmentData, .homeData, .educationData, .sportsData, .transportationData, .healthData, .phoneData{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.shoppingName, .foodName, .homeName, .educationName, .sportsName, .healthName, .phoneName{
+  font-size: 27px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.entertainmentName, .transportationName{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 25px;
+  margin-top: 2px;
+  
+}
+.moneyrecordsData1{
+  position: absolute;
+  background-color: white;
+  border-radius: 10px;
+  padding: 1vw;
+  /* margin-top: 3vh; */
+  /* margin-top: 3vh; */
+  display: flex;
+  /* flex-direction: column; */
+  min-height: 59vh;
+  /* min-height: 59vh; */
+  min-width: 95vw;
+  max-width: 96vw;
+  overflow: hidden;
+  top: 33vh;
+  display: none;
+  /* border: 1px solid black; */
+}
+.salarybox{
+  /* display: flex; */
+  border: 2px solid #1c7c00;
+  padding: 0.75rem;
+  border-radius: 10px;
+  width: 43vw;
+  margin-top: 1vh;
+  background-color: #CFFFCF;
+  height: 10vh;
+}
+.salarymoneyicon{
+  font-size: 30px;
+  padding: 0.75vw;
+  border-radius: 50%;
+  background-color: #1c7c00;
+  color: white;
+}
+.salarymoneyname{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 35px;
+  margin-top: 0.8vh;
+  margin-left: 1.25vw;
+}
+.salaryamount{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 33px;
+  font-weight: bold;
+  margin-top: 1.1vh;
+  margin-left: 18.5vw;
+  text-align: right;
+}
+.salarydiv{
+  display: flex;
+}
+.salarynote{
+  /* margin-left: 4vw; */
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(58, 55, 55);
+  position: relative;
+  bottom: 2vh;
+  left: 4.3vw;
+  /* border: 1px solid black; */
+  width: 16vw;
+}
+.salarydate{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  /* margin-left: 8vw; */
+  text-align: center;
+  font-size: 20px;
+  /* margin-bottom: 1vh; */
+  border: none;
+  /* position: relative; */
+}
+.incomerecords{
+  /* border: 1px solid black; */
+  border-right: 5px solid rgb(122, 116, 116);
+  width: 45.5vw;
+}
+.expenserecords{
+  /* border: 1px solid black; */
+  width: 45.5vw;
+}
+.incomerecordsName, .expenserecordsName{
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+}
+.analysisPage1{
+  background-color: white;
+  display: none;
+  padding: 1rem;
+  border-radius: 10px;
+  height: 85vh;
+}
+.analysisbars{
+  border: 8px solid rgb(211, 200, 200);
+  margin-left: 12vw;
+  width: 35vw;
+  border-radius: 10px;
+  padding: 1rem;
+  height: 65vh;
+  margin-top: 5vh;
+}
+.shoppingbar{
+  /* border: 1px solid black; */
+  display: flex;
+  margin-top: 1vh;
+}
+.shoppingbaricon, .foodbaricon, .entertainmentbaricon, .homebaricon, .educationbaricon, .sportsbaricon, .transportationbaricon, .healthbaricon, .phonebaricon{
+  font-size: 30px;
+  padding: 0.7rem;
+  border-radius: 50%;
+  background-color: #36A2EB;
+  color: white;
+}
+.foodbaricon, .phonebaricon{
+  background-color: #FF6384;
+}
+.entertainmentbaricon{
+  background-color: #FF9F40;
+}
+.homebaricon{
+  background-color: #FFCD56;
+}
+.educationbaricon{
+  background-color: #4BC0C0;
+}
+.sportsbaricon{
+  background-color: #9966FF;
+}
+.transportationbaricon{
+  background-color: #C9CBCF;
+}
+.shoppingbarname{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+  margin-left: 1vw;
+  margin-top: 0.7vh;
+}
+.shoppingbaramount, .foodbaramount, .educationbaramount, .entertainmentbaramount, .homebaramount, .sportsbaramount, .healthbaramount, .phonebaramount, .transportationbaramount{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 27px;
+  margin-top: 1.7vh;
+  margin-left: 20vw;
+}
+.foodbaramount{
+  margin-left: 22.4vw;
+}
+.entertainmentbaramount{
+  margin-left: 16.9vw;
+}
+.homebaramount{
+  margin-left: 21.7vw;
+}
+.educationbaramount{
+  margin-left: 19.5vw;
+}
+.sportsbaramount{
+  margin-left: 21.5vw;
+}
+.transportationbaramount{
+  margin-left: 16.5vw;
+}
+.healthbaramount{
+  margin-left: 21.4vw;
+}
+.phonebaramount{
+  margin-left: 21.7vw;
+}
+/* #expe  nseChart{
+  border: 1px solid black;
+} */
+ .analysisPage2{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-color: white;
+   padding: 1rem;
+   border-radius: 10px;
+   height: 80vh;
+   display: none;
+ }
+ .deletebutton{
+  position: relative;
+  bottom: 7vh;
+  padding: 0.7rem;
+  font-size: 25px;
+  border-radius: 50%;
+  left: 40vw;
+  border: 1px solid red;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+ }
+ .chatpage{
+  background-color: white;
+  border-radius: 10px;
+  display: none;
+  padding: 1rem;
+  height: 83vh;
+ }
+ .chatName{
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 40px;
+  margin-top: 1vh;
+ }
+ .chat-container{
+  /* background-color: rgba(255, 255, 255, 0.2); */
+  background-color: #d5eef5;
+  /* backdrop-filter: blur(10px); */
+  border: 1px solid black;
+  width: 60vw;
+  margin-top: 3vh;
+  margin-left: 18vw;
+  height: 69vh;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+  overflow: hidden;
+ }
+ .chat-box{
+  flex: 1;
+  overflow-y: auto;
+  background: transparent;
+  padding: 15px;
+ }
+ .message{
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 80%;
+  line-height: 1.4;  
+  font-size: larger;
+ }
+ .user-message{
+  background-color: rgb(0, 162, 255);
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  align-self: flex-end;
+  margin-left: auto;
+ }
+ .bot-message{
+  background-color: rgb(255, 255, 255);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  align-self: flex-start;
+ }
+ .input-area{
+  display: flex;
+  padding: 10px;
+  background-color: #aadfee;
+ }
+ .user-input{
+  flex: 1;
+  padding: 12px;
+  border: 1px solid grey;
+  outline: none;
+  border-radius: 8px;
+  font-size: larger;
+}
+.user-input::placeholder{
+  font-size: larger;
+}
+.send-btn{
+  color: white;
+  background-color: #1A73E8;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  margin-left: 10px;
+  border-radius: 8px;
+  font-size: larger;
+ }
